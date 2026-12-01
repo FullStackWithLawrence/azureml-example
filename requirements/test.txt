@@ -127,7 +127,7 @@ mdit-py-plugins==0.6.1
     # via jupytext
 mdurl==0.1.2
     # via markdown-it-py
-ml-dtypes==0.6.0
+ml-dtypes==0.7.0
     # via onnx
 msal==1.39.0
     # via
